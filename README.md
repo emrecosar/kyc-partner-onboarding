@@ -8,7 +8,9 @@ A simplified partner KYC onboarding service used as a demo for AI-assisted spec-
 
 ## For Meryem
 
-Before you start, read [`intro-for-meryem.md`](intro-for-meryem.md) — it explains what you're about to do and how to use the AI skill.
+Before you start, read [`openspec-for-product-managers.md`](openspec-for-product-managers.md). It explains OpenSpec from a PM's perspective, the skills, how to fan out work across parallel agents, and walks through this repo as the example.
+
+For a shorter intro to the exercise and the AI skill, see [`intro-for-meryem.md`](intro-for-meryem.md).
 
 Then come back here and follow the steps below.
 
@@ -54,6 +56,8 @@ openspec/
   brainstorm-prd.md     — The AI skill you'll use
 
 CLAUDE.md               — Instructions for the AI (read this for context on known gaps)
+openspec-for-product-managers.md — Read-first guide: OpenSpec for PMs
+intro-for-meryem.md     — Short intro to the exercise
 ```
 
 ---
